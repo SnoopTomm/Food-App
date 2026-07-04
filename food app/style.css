@@ -1,0 +1,91 @@
+.chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 300;
+  font-style: normal;
+}
+
+body {
+  background-color: hsl(24, 18%, 39%);
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto;
+}
+
+.search {
+    width: max-content;
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    border-radius: 28px;
+    background-color: hsla(19, 30%, 64%, 0.685);
+    width: 96%;
+    
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: #3b3030;
+    font-size: 16px;
+    margin-left: var(--padding);
+    flex: auto;
+}
+
+.search-input::placeholder {
+    color: #3b3030;
+}
+
+
+
+h1{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #50342c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: normal;
+    color: rgb(88, 64, 64);
+    text-align: center;
+    background: #c9b6a5;
+    padding: 10px 14px;
+    border-radius: 12px;
+    width: max-content;
+    max-width: 80%;
+    margin: 10px auto;
+}
+
+img {
+    margin-top: 30px;
+    width: 30%;
+    height: auto;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+}
+
+#response {
+    margin-top: 20px;
+    width: 600px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    background: #c9b6a5;
+    color: rgb(88, 64, 64);
+    min-height: 100px;
+    
+}

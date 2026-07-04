@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charlie's Advice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+</head>
+<script type="importmap">
+{
+    "imports": {
+        "@mlc-ai/web-llm": "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.46/lib/index.js"
+    }
+}
+</script>
+<body>
+    <h1 class="chewy-regular">Charlie's Cooking Advice</h1>
+    <div class="container">
+        <img src="charlie.png" />
+    </div>
+
+
+    <form class="search" id="chat">
+        <span class="material-symbols-outlined">search</span>
+        <input class="search-input" id="prompt" type="search" placeholder="Enter ingredients...">
+        <button type="submit">Ask Charlie</button>
+    </form>
+    <h2 >"Hi I'm Charlie! Your AI Cooking Asistant designed to help you create new recipes. Feel free to consult me about anything related to cooking!" ~ Charlie </h2>
+    <div class="container">
+        <div id="response">Loading Charlie...</div>
+    </div>
+    <script type="module" src="code.js"></script>
+</body>
+</html>
